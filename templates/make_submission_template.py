@@ -40,7 +40,8 @@ AMPS = [('B1', 'AF546', 'GAGGAGGGCAGCAAACGG', 'AA', 'TA', 'GAAGAGTCTTCCTTTACG'),
         ('B4', 'AF514', 'CCTCAACCTACCTCCAAC', 'AA', 'AT', 'TCTCACCATATTCGCTTC'),
         ('B5', 'AF594', 'CTCACTCCCAATCTCTAT', 'AA', 'AA', 'CTACCCTACAAATCCAAT')]
 SPECIES = ['Bicyclus anynana', 'Danio rerio', 'Nothobranchius furzeri', 'Drosophila melanogaster',
-           'Caenorhabditis elegans', 'Mus musculus', 'Homo sapiens', 'Other: type the species name']
+           'Caenorhabditis elegans', 'Mus musculus', 'Homo sapiens', 'Arabidopsis thaliana',
+           'Wolffia australiana', 'Other: type the species name']
 DYES = ['AF488', 'AF514', 'AF546', 'AF594', 'AF647', 'Other: type it']
 REGION = ['CDS', 'CDS and UTRs', "5′UTR", "3′UTR", 'Intron', 'Other: say in Notes']
 METHOD = ['HCR probe finder (this site)', 'Molecular Instruments', 'insitu_probe_generator', 'Own design / other tool']

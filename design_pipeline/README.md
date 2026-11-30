@@ -30,3 +30,10 @@ Species codes: `nfur`, `dmel`, `cele`, `mmus`, `hsap`.
 4. `python check_mrna.py <sp>`: verifies position, isoform coverage, part label and gene specificity of a sample of pairs.
 5. `python protein_xrefs.py <sp> <dataset.zip>` (optional): CCDS and Ensembl protein IDs from the CDS headers, added to search.
 6. `python export_mrna.py <repo>/tx <sp> ...`: writes `tx/<sp>/index.js` and the data chunks.
+
+## Species with only a genome and a GTF (Arabidopsis, Wolffia)
+
+Input: the NCBI datasets zip with `*_genomic.fna` and `genomic.gtf` only. Species codes: `atha`, `waus`.
+Step 1 is `python prep_gtf.py <sp> <dataset.zip>` instead of `prep_mrna.py`: it rebuilds every transcript by joining its
+exons (reverse-complemented on the minus strand), rebuilds each CDS from the CDS and stop-codon lines, and finds it
+inside the mRNA. The output is the same, so steps 2, 3, 4 and 6 run unchanged (step 5 does not apply).

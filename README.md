@@ -13,7 +13,7 @@ data/                       one workbook per designer (Dragonaut9000, Jeriel, Su
 user_submit/                submission forms emailed in by other people; dropped here, they show on the site
 gene_names.xlsx             short and long name for every gene name used in the data files
 hairpins.xlsx               HCR amplifier hairpins and initiators, B1-B20
-tx/                         pre-computed probe designs for every gene in seven species, loaded by the viewer
+tx/                         pre-computed probe designs for every gene in nine species, loaded by the viewer
 design_pipeline/            the scripts that produced tx/
 templates/                  HCR_probe_submission.xlsx (the public submission form, and the script that makes it)
                             and new_designer_TEMPLATE.xlsx (the full in-lab format)
@@ -25,10 +25,11 @@ index.html                  the viewer; open it in any browser, works offline
 ## The viewer
 
 `index.html` has five tabs. **Lab probe sets** lists every set designed in the lab or submitted by others. **Design from transcriptome**
-covers every protein-coding gene in seven species: *Bicyclus anynana* (ilBicAnyn1.1) and zebrafish (CDS only), and
-*Nothobranchius furzeri* (killifish), *Drosophila melanogaster*, *Caenorhabditis elegans*, mouse (GRCm39) and human
-(GRCh38.p14), designed on full NCBI RefSeq mRNAs. Choose a gene, the isoforms to target (all, or only the regions unique
-to one variant), the probe location (CDS by default; 5′UTR and 3′UTR can be added for the five mRNA-based species), the
+covers every protein-coding gene in nine species: *Bicyclus anynana* (ilBicAnyn1.1) and zebrafish (CDS only), and
+*Nothobranchius furzeri* (killifish), *Drosophila melanogaster*, *Caenorhabditis elegans*, mouse (GRCm39), human
+(GRCh38.p14), *Arabidopsis thaliana* (TAIR10.1) and the duckweed *Wolffia australiana*, designed on full NCBI RefSeq mRNAs
+(for the two plants, rebuilt from the genome and its annotation). Choose a gene, the isoforms to target (all, or only the regions unique
+to one variant), the probe location (CDS by default; 5′UTR and 3′UTR can be added for the seven mRNA-based species), the
 number of pairs, the amplifier (B1-B3) and the fluorophore, then add the set to the order. The isoform table gives the
 5′UTR, CDS and 3′UTR coordinates of every transcript and labels each isoform-unique region by the part it lies in. **Submit your probes** offers the submission form and explains how to send it in. **Amplifiers & hairpins** lists the H1, H2, I1 and I2 sequences for B1-B20. The order tray builds an IDT oPool sheet,
 an oligo list and a hairpin list, and warns when two genes share an amplifier or a fluorophore. Keep `index.html` and the
@@ -36,7 +37,7 @@ an oligo list and a hairpin list, and warns when two genes share an amplifier or
 
 The transcriptome designs are computational and untested. Rules: two 25-nt arms with a 2-nt gap; arm GC 30-80% and within
 30 points of each other; no run of 6 identical bases or GGGGG/CCCCC; no 18-mer shared with another gene (its CDS for
-B. anynana and zebrafish; any of its transcripts, UTRs and non-coding RNAs included, for the other five species); for
+B. anynana and zebrafish; any of its transcripts, UTRs and non-coding RNAs included, for the other seven species); for
 B. anynana each arm site also occurs at most once in the genome. Pairs are ranked toward 50% GC and balanced arms, with penalties
 for GGGG/CCCC and runs of 5.
 

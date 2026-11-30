@@ -761,7 +761,8 @@ if os.path.exists(hpath):
             hair[a] = dict(dye=s(r.get('Dye in source document')), I1=s(r.get('I1')), I2=s(r.get('I2')), H1=s(r.get('H1 (3′ dye)')), H2=s(r.get('H2 (5′ dye)')))
 outdir = os.path.dirname(os.path.abspath(out))
 SPECIES = (('bany', 'Bicyclus anynana'), ('danio', 'Danio rerio'), ('nfur', 'Nothobranchius furzeri (killifish)'),
-           ('dmel', 'Drosophila melanogaster'), ('cele', 'Caenorhabditis elegans'), ('mmus', 'Mus musculus'), ('hsap', 'Homo sapiens'))
+           ('dmel', 'Drosophila melanogaster'), ('cele', 'Caenorhabditis elegans'), ('mmus', 'Mus musculus'), ('hsap', 'Homo sapiens'),
+           ('atha', 'Arabidopsis thaliana'), ('waus', 'Wolffia australiana (duckweed)'))
 tx = [dict(id=k, name=v) for k, v in SPECIES
       if os.path.exists(os.path.join(outdir, 'tx', k, 'index.js')) or os.path.exists(os.path.join(here, 'tx', k, 'index.js'))]
 import base64

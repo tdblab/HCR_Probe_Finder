@@ -12,6 +12,8 @@ META = {
     'cele': ('Caenorhabditis elegans', 'WBcel235 (GCF_000002985.6), NCBI RefSeq / WormBase WS298'),
     'mmus': ('Mus musculus', 'GRCm39 (GCF_000001635.27), NCBI RefSeq'),
     'hsap': ('Homo sapiens', 'GRCh38.p14 (GCF_000001405.40), NCBI RefSeq, primary assembly'),
+    'atha': ('Arabidopsis thaliana', 'TAIR10.1 (GCF_000001735.4), NCBI RefSeq / TAIR and Araport; mRNAs rebuilt from genome + GTF'),
+    'waus': ('Wolffia australiana (duckweed)', 'ASM2967742v1 (GCF_029677425.1), NCBI RefSeq annotation 2025-12; mRNAs rebuilt from genome + GTF'),
 }
 RULES = ('Designed on the full mRNA of every protein-coding transcript; positions are on the mRNA. Two 25-nt arms with a 2-nt gap '
          '(HCR v3.0 split initiator). Hard filters: arm GC 30–80%, arms within 30 points of each other, no run of 6 identical bases, '
